@@ -1,7 +1,10 @@
 
 Техническое задание: [ТЗ.docx](https://github.com/user-attachments/files/17947287/default.docx)
+
 Спецификация: [Спецификация.docx](https://github.com/user-attachments/files/17947295/default.docx)
+
 Макет интерфейса: [макет интерфейса.docx](https://github.com/user-attachments/files/17947300/default.docx)
+
 Графы и тест-кейсы: [графы и тест-кейсы.docx](https://github.com/user-attachments/files/17947309/-.docx)
 
 Диаграмма вариантов использования:
