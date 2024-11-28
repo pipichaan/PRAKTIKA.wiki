@@ -14,6 +14,7 @@
 ![диаграмма последовательности](https://github.com/user-attachments/assets/8b9d73fc-8f16-46ff-940b-147698fe06f8)
 
 Диаграмма классов:
+
 ![Диаграмма без названия](https://github.com/user-attachments/assets/35542d05-5b99-4d44-b58d-bea0d72f47e8)
 
 
