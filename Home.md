@@ -1,5 +1,5 @@
 
-##Техническое задание:##
+**Техническое задание:**
 
  [ТЗ.docx](https://github.com/user-attachments/files/17947287/default.docx)
 
