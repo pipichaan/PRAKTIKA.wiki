@@ -740,9 +740,9 @@ Quantity присваивается значение, полученное из 
 
 ![image](https://github.com/user-attachments/assets/e6b7df3d-6d3d-4ce1-a2d3-3e1b5e9f1595)
 
-Рисунок 4 – Блок кода конфига
+Рисунок 4 – Блок кода 
 
-Следующим этапам нужно запустить SQL Server Management Studio и ввести в имя сервера (LocalDB)\MSSQLLocalDB, нажать кнопку «Соединить».
+Следующим этапом нужно запустить SQL Server Management Studio и ввести в имя сервера (LocalDB)\MSSQLLocalDB, нажать кнопку «Соединить».
 В списке баз данных появиться база данных Police.
 
 Теперь можно запустить приложение в Visual Studio и начать работу. 
