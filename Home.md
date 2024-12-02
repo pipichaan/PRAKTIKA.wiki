@@ -3,7 +3,7 @@
 
  [ТЗ.docx](https://github.com/user-attachments/files/17947287/default.docx)
 
-Диаграмма вариантов использования:
+# **Диаграмма вариантов использования:** #
 
 ![диаграмма вариантов использования2](https://github.com/user-attachments/assets/a762d02e-0f42-46fc-98be-fdadd8cb9473)
 
